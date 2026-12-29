@@ -1,0 +1,359 @@
+{
+  "meta": {
+    "title": "ARDA Grant Plan 2027",
+    "studio": "ARDA Design Studio",
+    "founder": "Lucas Issey",
+    "location": "Canggu, Bali",
+    "checked": "29 Dec 2026",
+    "eur_usd": 1.0865,
+    "repo_url": "https://github.com/keithbaumwald/arda-grant-engine"
+  },
+  "bets": [
+    {
+      "id": "wheelwright-2027",
+      "n": "Harvard GSD Wheelwright Prize",
+      "url": "https://www.gsd.harvard.edu/architecture/fellowships-prizes-and-travel-programs/wheelwright-prize/",
+      "v": "Individual: open worldwide",
+      "pitch": "Brazil-Indonesia tropical craft & open-plan tectonics field study",
+      "ask": 100000,
+      "p": 0.03,
+      "pp": 0.04,
+      "when": "7 Feb 2027 (confirmed)",
+      "st": "urgent",
+      "note": "Requires professional architecture degree conferred Feb 2012 or later (verify exact graduation date). 6,000-character research proposal + 10-image portfolio + 3 references."
+    },
+    {
+      "id": "loeb-2027",
+      "n": "Harvard GSD Loeb Fellowship (2027-2028)",
+      "url": "https://loebfellowship.gsd.harvard.edu/",
+      "v": "Individual: open worldwide",
+      "pitch": "Mid-career tropical urbanism & public-oriented architecture residency",
+      "ask": 58000,
+      "p": 0.04,
+      "pp": 0.05,
+      "when": "5 Jan 2027 (confirmed)",
+      "st": "urgent",
+      "note": "$57,500 stipend plus Cambridge housing and travel for one academic year (Aug 2027 to May 2028). Open internationally to practitioners with 8+ years experience; requires living in Cambridge."
+    },
+    {
+      "id": "emergent-ventures",
+      "n": "Emergent Ventures (Mercatus Center)",
+      "url": "https://www.mercatus.org/emergent-ventures",
+      "v": "Individual: open worldwide",
+      "pitch": "Open-source passive cooling & local timber detail library for tropical schools",
+      "ask": 25000,
+      "p": 0.04,
+      "pp": 0.05,
+      "when": "Rolling",
+      "st": "go",
+      "note": "Fast 1,500-word form open worldwide. Strictly bans AI-written prose; Lucas writes it directly in his own voice."
+    },
+    {
+      "id": "gif-pilot",
+      "n": "Global Innovation Fund (Pilot Stage)",
+      "url": "https://www.globalinnovation.fund/",
+      "v": "ARDA Bali: company & consortium",
+      "pitch": "Extreme-heat passive retrofit & resilient low-income housing kit in Indonesia",
+      "ask": 150000,
+      "p": 0.04,
+      "pp": 0.12,
+      "when": "Rolling",
+      "st": "partner",
+      "note": "Explicitly accepts for-profit companies in Indonesia (previously backed climate-resilient housing with Build Change). Must target low-income/vulnerable households; strong local NGO partner triples odds."
+    },
+    {
+      "id": "autodesk-foundation",
+      "n": "Autodesk Foundation (Built Environment)",
+      "url": "https://www.autodesk.org/",
+      "v": "ARDA Bali: company & consortium",
+      "pitch": "Low-carbon tropical timber/bamboo modular system & embodied-carbon workflow",
+      "ask": 75000,
+      "p": 0.03,
+      "pp": 0.06,
+      "when": "Rolling",
+      "st": "go",
+      "note": "Grants, impact capital, and free software for for-profit AEC/material ventures cutting embodied carbon. Needs a scalable product or repeatable building system, not one-off bespoke commissions."
+    },
+    {
+      "id": "uk-pact-id",
+      "n": "UK PACT Indonesia (Buildings & Cities)",
+      "url": "https://www.ukpact.co.uk/country-programme/indonesia",
+      "v": "ARDA Bali: company & consortium",
+      "pitch": "Passive decarbonization guidelines for tropical commercial & civic buildings",
+      "ask": 120000,
+      "p": 0.02,
+      "pp": 0.12,
+      "when": "Periodic 2027 calls",
+      "st": "partner",
+      "note": "UK government climate grant active in Indonesia's building decarbonization sector. Requires joining or co-leading a consortium with an Indonesian NGO, university, or public body."
+    },
+    {
+      "id": "nl-shifting-grounds",
+      "n": "Creative Industries Fund NL: Shifting Grounds",
+      "url": "https://www.stimuleringsfonds.nl/en/",
+      "v": "ARDA Bali: company & consortium",
+      "pitch": "Island ecological & contested-land spatial study in Bali/Lombok",
+      "ask": 27000,
+      "p": 0.02,
+      "pp": 0.16,
+      "when": "25 Feb 2027 (confirmed)",
+      "st": "partner",
+      "note": "Open call focused on design practices in island and contested contexts. Needs a Netherlands-based design/architecture co-applicant to submit, with ARDA as Indonesian partner."
+    },
+    {
+      "id": "nl-internationalisation",
+      "n": "Creative Industries Fund NL: Internationalisation",
+      "url": "https://www.stimuleringsfonds.nl/en/",
+      "v": "ARDA Bali: company & consortium",
+      "pitch": "Dutch-Indonesian sustainable timber & coastal resilience studio exchange",
+      "ask": 22000,
+      "p": 0.02,
+      "pp": 0.18,
+      "when": "Round 1: 14 Jan / Round 2: 18 Aug 2027",
+      "st": "partner",
+      "note": "Indonesia is a Dutch priority partner country. Two-phase process in 2027 (starting grants ~EUR 7.5k, full projects EUR 15k to 30k+); Dutch partner submits with ARDA letter of intent."
+    },
+    {
+      "id": "rumos-itau",
+      "n": "Rumos Itau Cultural (Brazil)",
+      "url": "https://www.itaucultural.org.br/rumos",
+      "v": "Brazil citizenship track",
+      "pitch": "Comparative monograph & exhibition on Brazilian tropical modernism in Southeast Asia",
+      "ask": 30000,
+      "p": 0.05,
+      "pp": 0.08,
+      "when": "Next biennial edital (watch 2027)",
+      "st": "watch",
+      "note": "Brazil's flagship private cultural grant. Accepts architecture, urbanism, and research proposals from Brazilians abroad when tied to Brazilian cultural context."
+    }
+  ],
+  "seeds": [
+    [
+      "Aga Khan Award for Architecture (17th Cycle, 2026-2028)",
+      "~$150k to $200k share ($1M pool)",
+      "Nominations open in 2027; awards in 2028. Built projects in use 1+ year in Indonesia (including Bali) qualify regardless of architect's faith. Grow in Kedungu School is a real candidate."
+    ],
+    [
+      "P4G Partnerships Indonesia (2027-2032 Growth Vision)",
+      "~$350k avg non-dilutive",
+      "Currently at startup capacity while transitioning to Bappenas's 2027-2032 roadmap. Watch for 2027 reopening; funds for-profit climate/water/circular ventures paired with 1 local NGO."
+    ],
+    [
+      "OBEL Teaching Fellowships (2028 cohort)",
+      "Up to $81.5k (EUR 75k)",
+      "Annual deadline ~1 Aug 2027 for 2028 courses. Co-applied globally with an accredited university to design and teach a course on the annual ecological architecture theme."
+    ],
+    [
+      "Graham Foundation Grants to Individuals (2027-2028 cycle)",
+      "$10k R&D / $20k Production",
+      "Annual Inquiry Form due ~15 Sep 2027; decisions May 2028. Open globally to individuals for public-facing architecture books, exhibitions, films, or research."
+    ],
+    [
+      "Rockefeller Bellagio Center Residency (2028 cycle)",
+      "26-day Lake Como residency + travel",
+      "2027 cycle closed Mar 2026; watch early 2027 for 2028 open call. Lodging and workspace included, no direct cash stipend."
+    ]
+  ],
+  "moves": [
+    [
+      "Line up one Indonesian NGO partner in Q1",
+      "Unlocks Global Innovation Fund, UK PACT Indonesia, and future P4G calls, lifting ARDA Bali's biggest company-level bets from ~3% to 12%+."
+    ],
+    [
+      "Pair with one Dutch architecture or research studio",
+      "Indonesia is a priority country for Creative Industries Fund NL. A single Dutch co-applicant opens Internationalisation Round 2 (Aug 2027), Shifting Grounds (Feb 2027), and International Vouchers."
+    ],
+    [
+      "Anchor one accredited university partner for OBEL",
+      "Whether in Brazil (UFPR), Indonesia, Europe, or the US, a host school turns a studio research thesis into an EUR 75k (~$81.5k) teaching fellowship."
+    ],
+    [
+      "Document Grow in Kedungu School & Kedungu Plaza as R&D case studies",
+      "Measure passive cooling, daylighting, timber carbon, and community usage. Real post-occupancy data separates ARDA from aesthetic portfolios on Aga Khan, GIF, and research juries."
+    ]
+  ],
+  "cal": [
+    {
+      "mo": "Jan 2027",
+      "items": [
+        {
+          "d": "5 Jan",
+          "iso": "2027-01-05",
+          "t": "Harvard GSD Loeb Fellowship deadline (2027-2028 residential year in Cambridge)",
+          "who": "Lucas decides immediately; letters due 12 Jan"
+        },
+        {
+          "d": "14 Jan",
+          "iso": "2027-01-14",
+          "t": "Creative Industries Fund NL Internationalisation Round 1 closes (skip unless Dutch partner is already ready; target Round 2 in Aug)",
+          "who": "Dutch partner submits"
+        },
+        {
+          "d": "mid Jan",
+          "t": "Verify exact graduation month for Wheelwright eligibility (must be Feb 2012 or later) and lock research thesis",
+          "who": "Lucas + Claude"
+        },
+        {
+          "d": "late Jan",
+          "t": "Shortlist 3 Indonesian climate/education NGOs and 3 Dutch architecture studios for partner outreach",
+          "who": "Claude drafts, Lucas sends"
+        }
+      ]
+    },
+    {
+      "mo": "Feb 2027",
+      "items": [
+        {
+          "d": "7 Feb",
+          "iso": "2027-02-07",
+          "t": "Harvard GSD Wheelwright Prize deadline ($100k): 6,000-char proposal, 10-image portfolio, 3 references",
+          "who": "Claude structures, Lucas edits & submits"
+        },
+        {
+          "d": "16 Feb",
+          "iso": "2027-02-16",
+          "t": "Creative Industries Fund NL International Vouchers Round 1 cutoff (or 30 apps)",
+          "who": "Dutch partner"
+        },
+        {
+          "d": "25 Feb",
+          "iso": "2027-02-25",
+          "t": "Creative Industries Fund NL Open Call Shifting Grounds closes (island/contested land focus)",
+          "who": "Dutch partner + ARDA"
+        }
+      ]
+    },
+    {
+      "mo": "Mar to May",
+      "items": [
+        {
+          "d": "Mar",
+          "t": "Submit Emergent Ventures 1,500-word application (rolling, written directly by Lucas)",
+          "who": "Lucas writes"
+        },
+        {
+          "d": "Apr",
+          "t": "Submit Global Innovation Fund pilot concept note with Indonesian NGO partner",
+          "who": "Claude drafts, Lucas + NGO submit"
+        },
+        {
+          "d": "May",
+          "t": "Pitch Autodesk Foundation built-environment intake if modular timber/carbon tool is packaged",
+          "who": "Claude + Lucas"
+        },
+        {
+          "d": "spring",
+          "t": "Watch Rockefeller Bellagio 2028 open call and Aga Khan 17th Cycle nomination launch",
+          "who": "Claude monitors"
+        }
+      ]
+    },
+    {
+      "mo": "Jun to Aug",
+      "items": [
+        {
+          "d": "1 Aug",
+          "iso": "2027-08-01",
+          "t": "OBEL Teaching Fellowships est. deadline (up to EUR 75k for 2028 course, with university host)",
+          "who": "Lucas + host university"
+        },
+        {
+          "d": "18 Aug",
+          "iso": "2027-08-18",
+          "t": "Creative Industries Fund NL Internationalisation Round 2 closes (main realistic Dutch window)",
+          "who": "Dutch partner + ARDA"
+        }
+      ]
+    },
+    {
+      "mo": "Sep to Dec",
+      "items": [
+        {
+          "d": "15 Sep",
+          "iso": "2027-09-15",
+          "t": "Graham Foundation Grants to Individuals Inquiry Form est. deadline ($10k to $20k, awards May 2028)",
+          "who": "Claude drafts, Lucas submits"
+        },
+        {
+          "d": "autumn",
+          "t": "Watch UK PACT Indonesia calls, P4G 2027-2032 reopening, and Rumos Itau Cultural edital",
+          "who": "Claude monitors"
+        },
+        {
+          "d": "Dec",
+          "t": "Review 2027 outcomes, convert any 2027 pilot into a 2028 scale-up bid, and refresh plan-data.json",
+          "who": "Lucas + Claude"
+        }
+      ]
+    }
+  ],
+  "skips": [
+    [
+      "Holcim Foundation Awards",
+      "Concluded its 20-year competition cycle (2004 to 2025) in late 2025. No 2027 submission cycle exists."
+    ],
+    [
+      "Prince Claus Fund Seed Awards (EUR 5,000)",
+      "Both Brazil and Indonesia are eligible countries, but the award is restricted to practitioners in their first 1 to 5 years of professional career."
+    ],
+    [
+      "Built by Nature",
+      "Active timber construction hubs are concentrated in Europe and East Africa with no active Indonesia grant track."
+    ],
+    [
+      "Commercial villa & resort design builds",
+      "Private hospitality commissions are ineligible for research, cultural, and climate grants unless reframed around open-source R&D, extreme-heat adaptation, or public benefit."
+    ],
+    [
+      "EU Horizon / Creative Europe as lead applicant",
+      "Require an EU-established coordinator. ARDA can only join as a third-country partner inside an existing EU consortium."
+    ],
+    [
+      "Payroll-refund domestic R&D tax/grant schemes",
+      "Refund audited local engineering payroll against receipts, creating heavy admin for lean boutique studios."
+    ]
+  ],
+  "who": {
+    "lucas": [
+      "Confirm graduation month for Wheelwright (Feb 2012 cutoff) and whether a Cambridge year for Loeb fits life in Bali",
+      "Choose 1 to 2 core architectural theses to anchor the year (e.g., open-plan tropical schools or low-carbon Balinese timber)",
+      "Curate drawings, photos, and site data from Grow in Kedungu School and Kedungu Plaza",
+      "Make warm intros to 1 Indonesian NGO, 1 Dutch studio, and 1 university contact",
+      "Write Emergent Ventures in your own voice and spend 1 to 2 hours reviewing and submitting each bid"
+    ],
+    "partner": [
+      "Indonesian NGO: co-sign Global Innovation Fund, UK PACT Indonesia, and future P4G bids",
+      "Dutch design/architecture studio: act as lead applicant on Creative Industries Fund NL calls",
+      "Accredited university: host an OBEL Teaching Fellowship course for 2028",
+      "Nominator / peer network: support Aga Khan 17th Cycle nomination for built community/school work"
+    ],
+    "claude": [
+      "Run the 6-lane architecture hunt in BRIEF.md and verify every live quote with scripts/check_quotes.py",
+      "Stress-test odds, track deadlines, and rebuild this dashboard via python3 scripts/portfolio.py --page",
+      "Draft full proposals, budgets, partner outreach notes, and portfolio narratives for each target grant",
+      "Build clean evergreen companion microsites for any open-source toolkit or R&D study ARDA pitches",
+      "Monitor UK PACT, P4G, Aga Khan, Rumos, and Dutch embassy calls for new 2027 windows"
+    ]
+  },
+  "decide": [
+    "Exact graduation date: if Lucas's architecture degree was conferred in Feb 2012 or later, Wheelwright ($100k, due 7 Feb 2027) is the highest-value solo shot of Q1.",
+    "Residency appetite: Loeb Fellowship ($57.5k + housing, due 5 Jan 2027) requires spending Aug 2027 to May 2028 in Cambridge. Keep it only if a Harvard sabbatical fits ARDA's studio schedule.",
+    "Primary R&D thesis: pick whether ARDA leads with Open-Plan Tropical Schools (Grow in Kedungu School), Low-Carbon Timber/Bamboo Systems (Kedungu Plaza), or Extreme-Heat Coastal Housing.",
+    "First partner unlock: picking one Indonesian NGO or one Dutch architecture studio moves expected 2027 grant value by roughly 2.5x."
+  ],
+  "src": [
+    ["Harvard GSD Wheelwright Prize", "https://www.gsd.harvard.edu/architecture/fellowships-prizes-and-travel-programs/wheelwright-prize/"],
+    ["Harvard GSD Loeb Fellowship", "https://loebfellowship.gsd.harvard.edu/"],
+    ["Graham Foundation", "https://www.grahamfoundation.org/grant_programs"],
+    ["OBEL Foundation", "https://obel.foundation/"],
+    ["Emergent Ventures", "https://www.mercatus.org/emergent-ventures"],
+    ["Global Innovation Fund", "https://www.globalinnovation.fund/"],
+    ["Autodesk Foundation", "https://www.autodesk.org/"],
+    ["UK PACT Indonesia", "https://www.ukpact.co.uk/country-programme/indonesia"],
+    ["Creative Industries Fund NL", "https://www.stimuleringsfonds.nl/en/"],
+    ["P4G Partnerships", "https://p4gpartnerships.org/"],
+    ["Aga Khan Award for Architecture", "https://the.akdn/en/how-we-work/our-agencies/aga-khan-trust-culture/akaa"],
+    ["Rumos Itau Cultural", "https://www.itaucultural.org.br/rumos"],
+    ["Holcim Foundation (Archive)", "https://www.holcimfoundation.org/awards"]
+  ]
+}

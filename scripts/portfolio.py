@@ -1,9 +1,9 @@
-"""ARDA 2027 grant portfolio: exact win distribution and dashboard builder.
+"""ARDA 2027 grant portfolio: exact win distribution (gross & ARDA net share) and dashboard builder.
 
-Reads data/plan-data.json (the single source of truth for site/index.html).
-Odds are conservative starter estimates, not published guarantees. Edit data/plan-data.json, then:
-    python3 scripts/portfolio.py          print solo vs partnered numbers and run self-checks
-    python3 scripts/portfolio.py --page   inject data/plan-data.json into site/index.html
+Reads data/plan-data.json (the single source of truth for site/public/index.html).
+Odds are conservative red-teamed estimates, not published guarantees. Edit data/plan-data.json, then:
+    python3 scripts/portfolio.py          print solo, partnered gross, and ARDA net share numbers
+    python3 scripts/portfolio.py --page   inject data/plan-data.json into site/public/index.html
 """
 import json
 import re
@@ -16,12 +16,14 @@ PAGE_PATH = ROOT / "site" / "public" / "index.html"
 DATA = json.loads(DATA_PATH.read_text(encoding="utf-8"))
 
 
-def distribution(bets, key="p"):
-    """Exact discrete distribution of total dollars won in $1,000 steps."""
+def distribution(bets, prob_key="p", amt_key="ask"):
+    """Exact discrete distribution of total dollars won in $500 steps."""
     dist = {0: 1.0}
     for b in bets:
-        p = b[key]
-        step = round(b["ask"] / 1000)
+        p = b[prob_key]
+        if p <= 0:
+            continue
+        step = round(b[amt_key] / 500)
         nxt = {}
         for total, prob in dist.items():
             nxt[total] = nxt.get(total, 0.0) + prob * (1.0 - p)
@@ -31,7 +33,7 @@ def distribution(bets, key="p"):
 
 
 def chance_of(dist, usd):
-    return sum(prob for total, prob in dist if total * 1000 >= usd)
+    return sum(prob for total, prob in dist if total * 500 >= usd)
 
 
 def quantile(dist, q):
@@ -39,34 +41,33 @@ def quantile(dist, q):
     for total, prob in dist:
         run += prob
         if run >= q:
-            return total * 1000
-    return dist[-1][0] * 1000
+            return total * 500
+    return dist[-1][0] * 500
 
 
-def summary(bets, key="p"):
-    d = distribution(bets, key)
+def summary(bets, prob_key="p", amt_key="ask"):
+    d = distribution(bets, prob_key, amt_key)
     return {
         "bets": len(bets),
-        "total_asked_usd": sum(b["ask"] for b in bets),
-        "expected_value_usd": round(sum(b["ask"] * b[key] for b in bets)),
-        "p10_bad_year_usd": quantile(d, 0.10),
+        "total_pool_usd": sum(b[amt_key] for b in bets),
+        "expected_value_usd": round(sum(b[amt_key] * b[prob_key] for b in bets)),
         "p50_median_usd": quantile(d, 0.50),
         "p90_good_year_usd": quantile(d, 0.90),
         "chance_25k_plus": round(chance_of(d, 25_000), 3),
+        "chance_50k_plus": round(chance_of(d, 50_000), 3),
         "chance_100k_plus": round(chance_of(d, 100_000), 3),
-        "chance_250k_plus": round(chance_of(d, 250_000), 3),
     }
 
 
 def self_check(bets):
-    toy = distribution([{"ask": 100_000, "p": 0.5}] * 2, "p")
+    toy = distribution([{"ask": 100_000, "p": 0.5}] * 2, "p", "ask")
     assert [round(p, 6) for _, p in toy] == [0.25, 0.5, 0.25], f"toy check failed: {toy}"
-    for key in ("p", "pp"):
-        total_prob = sum(prob for _, prob in distribution(bets, key))
-        assert abs(total_prob - 1.0) < 1e-9, f"{key} distribution sums to {total_prob}"
+    for prob_key, amt_key in (("p", "net"), ("pp", "ask"), ("pp", "net")):
+        total_prob = sum(prob for _, prob in distribution(bets, prob_key, amt_key))
+        assert abs(total_prob - 1.0) < 1e-9, f"{prob_key}/{amt_key} sums to {total_prob}"
     for b in bets:
-        assert 0 < b["p"] <= b["pp"] < 1, f"bad odds on {b['id']}"
-        assert b["ask"] > 0, f"bad ask on {b['id']}"
+        assert 0 <= b["p"] <= b["pp"] < 1, f"bad odds on {b['id']}"
+        assert 0 < b["net"] <= b["ask"], f"bad ask/net on {b['id']}"
 
 
 def inject_page():
@@ -90,9 +91,13 @@ def inject_page():
 if __name__ == "__main__":
     bets = DATA["bets"]
     self_check(bets)
-    for label, key in (("Solo / ARDA alone", "p"), ("With partner (NGO / Uni / Dutch studio)", "pp")):
+    for label, pk, ak in (
+        ("Solo / ARDA alone", "p", "net"),
+        ("With partner (gross project value)", "pp", "ask"),
+        ("With partner (ARDA net share only)", "pp", "net"),
+    ):
         print(f"\n{label}")
-        for k, v in summary(bets, key).items():
+        for k, v in summary(bets, pk, ak).items():
             fmt = f"{v * 100:.1f}%" if k.startswith("chance_") else f"{v:,}"
             print(f"  {k}: {fmt}")
     if "--page" in sys.argv:
